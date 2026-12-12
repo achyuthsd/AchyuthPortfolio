@@ -377,6 +377,15 @@ border-radius: 15px;
     background-repeat: no-repeat;
     background-position: center;
 }
+.projleft4{
+
+    width: 40%;
+     background-image: url("veloride.png");
+    background-size: cover;    
+border-radius: 15px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
 .projright{
    
     width: 60%;
